@@ -10,7 +10,7 @@ whatever theme `omarchy theme set` last applied.
 
 ```bash
 omarchy plugin disable omarchy.lock
-omarchy plugin add https://github.com/dkgamer02ai/nova-lock.git --enable
+omarchy plugin add https://github.com/sudosohan/nova-lock.git --enable
 ```
 
 Disable the stock lock first: both plugins register the same `lock` IPC target, and
